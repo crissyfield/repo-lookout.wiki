@@ -1,5 +1,5 @@
-## Server Software Configuration
+# Server Software Configuration
 
-- [nginx]()
-- [Apache]()
-- [Caddy]()
+- [nginx](nginx)
+- [Apache](Apache)
+- [Caddy](Caddy)
