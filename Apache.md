@@ -9,6 +9,12 @@ directive to your `httpd.conf` file:
 </DirectoryMatch>
 ```
 
+If you want to return a `404` HTTP status code instead of `403`, also add the following line:
+
+```apache
+RedirectMatch 404 ^/.*/\.git/
+```
+
 Don't forget to restart Apache after making the change, e.g. on Debian:
 
 ```bash
