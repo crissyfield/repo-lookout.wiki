@@ -9,6 +9,14 @@ location ~ /\.git {
 }
 ```
 
+If you want to return a `404` HTTP status code instead of `403`, use the following instead:
+
+```apache
+location ~ /\.git {
+    return 404;
+}
+```
+
 Don't forget to restart nginx after making the change, e.g. on Debian:
 
 ```bash
