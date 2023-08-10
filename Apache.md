@@ -4,7 +4,7 @@ If you are using the [Apache HTTP server](https://httpd.apache.org), add the fol
 directive to your `httpd.conf` file:
 
 ```apache
-<DirectoryMatch "^/.*/\.git/">
+<DirectoryMatch "/\.git">
     Deny from all
 </DirectoryMatch>
 ```
@@ -12,11 +12,11 @@ directive to your `httpd.conf` file:
 If you want to return a `404` HTTP status code instead of `403`, use the following instead:
 
 ```apache
-<DirectoryMatch "^/.*/\.git/">
+<DirectoryMatch "/\.git">
     Deny from all
 </DirectoryMatch>
 
-RedirectMatch 404 ^/.*/\.git/
+RedirectMatch 404 /\.git
 ```
 
 Don't forget to restart Apache after making the change, e.g. on Debian:
