@@ -16,7 +16,7 @@ If you want to return a `404` HTTP status code instead of `403`, use the followi
     Deny from all
 </DirectoryMatch>
 
-RedirectMatch 404 /\.git
+RedirectMatch 404 "/\.git"
 ```
 
 Don't forget to restart Apache after making the change, e.g. on Debian:
