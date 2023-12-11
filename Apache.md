@@ -1,6 +1,6 @@
 # Preventing Git repository exposure in Apache
 
-## With access to the `https.conf` file
+## Via global `https.conf` file (recommended)
 
 If you are using the [Apache HTTP server](https://httpd.apache.org), add the following `DirectoryMatch`
 directive to your `httpd.conf` file:
@@ -28,7 +28,7 @@ directive to your `httpd.conf` file:
 > sudo systemctl restart apache2
 > ```
 
-## Without access to the `https.conf` file
+## Via local `.htaccess` file
 
 If you are using the [Apache HTTP server](https://httpd.apache.org) on a shared host, add the following directives to you local `.htaccess` file:
 
